@@ -1,0 +1,104 @@
+/*Se ajusta una altura, color y un despliegue de grilla para el titulo y el logo de la pagina
+tambien el color de letra y los margenes que se va a usar */
+#idHeader{
+    height:  110px;
+    background-color: #4CC9F0;
+    display:grid;
+    grid-template-columns: 30% 70%; 
+    color: #1D3557;
+    gap:160px;
+    margin-bottom: 20px;
+}
+
+/* Margen para la imagen con respecto a su contenedor, su tamanio y altura*/
+#imgHeader{
+    margin: 0 90px;
+    width: 110px;
+    height: auto;
+}
+
+/* contenedor central que almancena las grillas de los medicos,posee su distribucion, su despligue en 
+grillas, la fuente de letra, los bordes redondeados, los espacios entre linea, los margenes y color de letra*/
+#divCentral{
+    background-color: #EDF6FF;
+    display:grid;
+    grid-template-columns: 32% 32% 32%;
+    grid-gap: 20px;
+    font-family: 'Times New Roman', Times, serif;
+    border-radius: 2px;
+    line-height: 1.9;
+    margin: 0 10px;
+    color: #1D3557;
+}
+
+/* Contenedores para medicos, aplica para subdivcentral1,2 y 3, contiene su configuracion para los bordes,
+el color de fondo, la altura minima que tendria cada grilla, y dependiendo de la grilla su alineacion del texto,
+los paddings para su margen interno y el despliegue flexible para que se almacene todo en la misma columna,
+justifty content para que la informacion se pegue a los extremos de las grillas*/
+.subdivCentral1{
+    border-radius: 20px;
+    border: 1px solid #4361EE;
+    background-color:#4895EF;
+    min-height: 330px;
+    text-align: right;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.subdivCentral2{
+    border-radius: 20px;
+    border: 1px solid #2EC4B6;
+    background-color:#2EC4B6;
+    min-height: 330px;
+    text-align: center;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.subdivCentral3{
+    border-radius: 20px;
+    border: 1px solid #FF9F1C;
+    background-color:#FFBF69;
+    min-height: 330px;
+    text-align: left;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+/*Contendor que almacena el boton y la imagen de cada medico */
+.imgBotonDoc{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+}
+/*Estilos para el boton*/
+.imgBotonDoc button{
+    background-color: #2563EB;
+    color: white;
+    border: none;
+    padding: 10px 18px;
+    border-radius: 8px;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+/*Configuracion para la imagen dentro del contenedor*/
+.imgBotonDoc img{
+    width: 80px;
+    height: auto;
+}
+/*Contenedor del footer, contiene estilos de letra, espacios, color de fondo y margenes */
+.divFooter{
+    background-color: #4CC9F0;
+    min-height: 150px;
+    margin-top: 20px;
+    text-align: center;
+    font-family: 'Times New Roman', Times, serif;
+    line-height: 1.8;
+}
